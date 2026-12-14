@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MD Saiful Islam — Electrician and Plumber based in Dubai, United Arab Emirates. Originally from Terokhada, Khulna, Bangladesh.">
+  <meta name="author" content="MD Saiful Islam">
+  <meta property="og:title" content="MD Saiful Islam | Personal Profile">
+  <meta property="og:description" content="Personal biography of MD Saiful Islam, Electrician & Plumber in Dubai, UAE.">
+  <meta property="og:image" content="profile.jpg">
+  <title>MD Saiful Islam | Personal Profile</title>
+  <style>
+    :root { --navy:#10243a; --blue:#1e557d; --gold:#d6ad65; --ink:#203040; --muted:#657487; --paper:#f5f7fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Noto Sans Bengali","Segoe UI",sans-serif; color:var(--ink); background:var(--paper); line-height:1.75; }
+    .hero { background:linear-gradient(135deg,#0d2034,#1d5278); color:white; padding:54px 20px 72px; text-align:center; }
+    .wrap { width:min(940px, calc(100% - 32px)); margin:auto; }
+    .portrait { width:168px; height:168px; object-fit:cover; object-position:center 25%; border-radius:50%; border:5px solid rgba(255,255,255,.92); box-shadow:0 12px 35px #07182766; background:white; }
+    h1 { margin:18px 0 2px; font-size:clamp(2rem,6vw,3rem); letter-spacing:.04em; line-height:1.2; }
+    .subtitle { color:#dbe8f2; margin:8px 0 0; font-size:1.05rem; }
+    .location { display:inline-block; margin-top:16px; border:1px solid #ffffff55; border-radius:30px; padding:5px 15px; color:#f3e7d2; font-size:.92rem; }
+    main { margin:-34px auto 50px; position:relative; }
+    .card { background:white; border-radius:18px; padding:clamp(22px,5vw,38px); margin:18px 0; box-shadow:0 12px 34px #18334d0d; border:1px solid #e7edf2; }
+    h2 { color:var(--navy); font-size:1.35rem; margin:0 0 14px; }
+    h2:after { content:""; display:block; width:48px; height:3px; background:var(--gold); margin-top:8px; border-radius:5px; }
+    p { margin:0 0 13px; }
+    .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; }
+    .fact { padding:14px 16px; background:#f5f8fb; border-radius:12px; }
+    .fact small { display:block; color:var(--muted); font-size:.82rem; }
+    .fact strong { color:var(--navy); font-weight:650; }
+    .lang { display:flex; justify-content:center; gap:8px; margin:0 0 16px; }
+    button { border:1px solid #d5e0e9; border-radius:30px; padding:9px 17px; background:white; color:var(--navy); font:inherit; cursor:pointer; }
+    button.active { background:var(--navy); color:white; border-color:var(--navy); }
+    .bio[hidden] { display:none; }
+    footer { text-align:center; color:var(--muted); padding:0 16px 35px; font-size:.9rem; }
+    .thanks { color:var(--blue); font-weight:650; }
+    @media (max-width:520px) { .hero { padding-top:40px; } .portrait { width:145px; height:145px; } .card { border-radius:14px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <img class="portrait" src="profile.jpg" alt="Portrait of MD Saiful Islam">
+      <h1>MD SAIFUL ISLAM</h1>
+      <p class="subtitle">Electrician &amp; Plumber</p>
+      <span class="location">Terokhada, Khulna, Bangladesh · Dubai, UAE</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Personal Information | ব্যক্তিগত তথ্য</h2>
+      <div class="facts">
+        <div class="fact"><small>Full name · পূর্ণ নাম</small><strong>MD Saiful Islam (মোঃ সাইফুল ইসলাম)</strong></div>
+        <div class="fact"><small>Birthplace · জন্মস্থান</small><strong>Terokhada, Khulna, Bangladesh</strong></div>
+        <div class="fact"><small>Current location · বর্তমান অবস্থান</small><strong>Dubai, United Arab Emirates</strong></div>
+        <div class="fact"><small>Profession · পেশা</small><strong>Electrician &amp; Plumber</strong></div>
+      </div>
+    </section>
+
+    <div class="lang" aria-label="Choose language">
+      <button id="bnBtn" class="active" type="button" onclick="showBio('bn')">বাংলা</button>
+      <button id="enBtn" type="button" onclick="showBio('en')">English</button>
+    </div>
+
+    <section id="bnBio" class="card bio">
+      <h2>আমার পরিচয়</h2>
+      <p>আমার নাম মোঃ সাইফুল ইসলাম। আমার জন্ম বাংলাদেশের খুলনা জেলার তেরখাদা উপজেলায়।</p>
+      <p>আমার শিক্ষাজীবনের শুরু পারহাজীগ্রাম সরকারি প্রাথমিক বিদ্যালয়ে। সেখানে আমি প্রথম থেকে পঞ্চম শ্রেণি পর্যন্ত পড়াশোনা করি। পরবর্তীতে মোকামপুর পঞ্চপল্লি আদর্শ মাধ্যমিক বিদ্যালয় থেকে এসএসসি পাস করি।</p>
+      <p>পড়াশোনা শেষ করে বেশ কিছুদিন বাংলাদেশে অবস্থান করার পর জীবিকার সন্ধানে সংযুক্ত আরব আমিরাতের দুবাইয়ে পাড়ি জমাই। বর্তমানে আমি দুবাইয়ে ইলেকট্রিক্যাল ও প্লাম্বিংয়ের কাজের সঙ্গে যুক্ত আছি। আলহামদুলিল্লাহ, পরিশ্রম ও সততার মাধ্যমে নিজের জীবন এগিয়ে নেওয়ার চেষ্টা করছি।</p>
+      <p>ব্যক্তিগত জীবনে আমি বিবাহিত। আমার স্ত্রীর নাম মিতু খাতুন। তাঁর বাড়ি নড়াইল জেলার কালিয়া উপজেলায়। স্ত্রীকে নিয়ে আমি সুখী ও সুন্দর পারিবারিক জীবন কাটাচ্ছি।</p>
+      <p>আমি বিশ্বাস করি, সততা, পরিশ্রম, ধৈর্য এবং পরিবারের ভালোবাসা মানুষের জীবনের সবচেয়ে বড় শক্তি।</p>
+      <p class="thanks">আলহামদুলিল্লাহ, জীবনের প্রতিটি ভালো মুহূর্তের জন্য মহান আল্লাহর কাছে কৃতজ্ঞ।</p>
+    </section>
+
+    <section id="enBio" class="card bio" hidden>
+      <h2>About Me</h2>
+      <p>My name is MD Saiful Islam. I was born in Terokhada, Khulna, Bangladesh.</p>
+      <p>I began my education at Parhajigram Government Primary School, where I studied from Grade 1 to Grade 5. Later, I attended Mokampur Panchapalli Adarsha Secondary School and successfully completed my Secondary School Certificate (SSC).</p>
+      <p>After spending some time in Bangladesh, I moved to Dubai, United Arab Emirates, in search of better livelihood opportunities. I currently work in electrical and plumbing services. Alhamdulillah, I strive to build a better life through hard work and honesty.</p>
+      <p>I am married to Mitu Khatun, who is from Kalia, Narail, Bangladesh. I am happy and grateful to share my life with my wife.</p>
+      <p>I believe honesty, hard work, patience and family love are among the greatest strengths in life.</p>
+      <p class="thanks">Alhamdulillah, I am grateful to Almighty Allah for every blessing in my life.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> MD Saiful Islam · Personal profile</footer>
+  <script>
+    function showBio(lang) {
+      const bn = lang === 'bn';
+      document.getElementById('bnBio').hidden = !bn;
+      document.getElementById('enBio').hidden = bn;
+      document.getElementById('bnBtn').classList.toggle('active', bn);
+      document.getElementById('enBtn').classList.toggle('active', !bn);
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
